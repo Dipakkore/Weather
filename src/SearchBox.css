@@ -1,0 +1,7 @@
+.SearchBox{
+    text-align: center;
+    background-color: rgb(134, 251, 144);
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
